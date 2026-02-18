@@ -1,0 +1,14 @@
+# Library Management System
+
+This is a DBMS-based Library Management System project.
+
+## Features
+- Add, edit, delete books
+- Member management
+- Issue and return books
+- Admin and user login system
+
+## Technologies Used
+- PHP
+- MySQL
+- HTML, CSS
